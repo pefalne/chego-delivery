@@ -1,5 +1,7 @@
 # Chegô · app de delivery de demonstração
 
+[![CI](https://img.shields.io/github/actions/workflow/status/pefalne/chego-delivery/ci.yml?branch=main&label=CI)](https://github.com/pefalne/chego-delivery/actions/workflows/ci.yml) [![CodeQL](https://img.shields.io/github/actions/workflow/status/pefalne/chego-delivery/codeql.yml?branch=main&label=CodeQL)](https://github.com/pefalne/chego-delivery/actions/workflows/codeql.yml)
+
 > **Projeto de portfólio. Os pedidos não são reais:** restaurantes, preços e notas são fictícios, nada é cobrado e nada é entregue.
 
 O Chegô é um app web de delivery de comida com restaurantes inventados de Caruaru e Recife. O fluxo completo roda no navegador, sem backend: buscar, abrir o cardápio, montar a sacola com opcionais, aplicar cupom, finalizar com Pix, cartão ou dinheiro e acompanhar o pedido.
