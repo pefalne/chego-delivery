@@ -34,5 +34,12 @@
     "deploymentEnabled": {
       "revisao-geral-entrecho": false
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://restaurante.entrecho.com.br/delivery",
+      "permanent": false
+    }
+  ]
 }
